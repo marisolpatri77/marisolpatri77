@@ -30,5 +30,5 @@ Para el contrato de la API, el código, los tests y la documentación. Cada prop
 - Trabajar con ramas y pull requests desde el principio.
 
 ### Links
-- 🎤 [Mi pitch de 60 segundos](PEGAR_LINK_PITCH)
+- 🎤 [Mi pitch de 60 segundos](https://drive.google.com/file/d/1KVcNy4hEoxIAcBsjclVVLR9gtCM-fUxg/view?usp=sharing)
 - 💻 [Repositorio](https://github.com/CatyLap/FeriaAndina-Integrador)
